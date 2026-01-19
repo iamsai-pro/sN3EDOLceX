@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanguturi Venkata Sujith Gopi - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Instructions -->
+    <!-- To run this website:
+        1. Save the HTML code as index.html
+        2. Save the CSS code as style.css in the same directory
+        3. Open index.html in your web browser.
+    -->
+
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1 id="name"></h1>
+                <p id="title"></p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 id="hero-name"></h2>
+                <p id="hero-summary"></p>
+                <div id="hero-contact">
+                    <a href="#" id="hero-email"></a>
+                    <span id="hero-location"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p id="about-summary"></p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div id="skills-list">
+                <!-- Skills will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div id="projects-list">
+                <!-- Projects will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <div id="experience-list">
+                <!-- Experience will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <div id="education-list">
+                <!-- Education will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <div class="container">
+            <h2>Certifications</h2>
+            <div id="certifications-list">
+                <!-- Certifications will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements">
+        <div class="container">
+            <h2>Achievements</h2>
+            <ul id="achievements-list">
+                <!-- Achievements will be dynamically loaded here -->
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-details">
+                <p>Email: <a href="#" id="contact-email"></a></p>
+                <p>Phone: <a href="#" id="contact-phone"></a></p>
+                <p>Location: <span id="contact-location"></span></p>
+                <div class="social-links">
+                    <a href="#" id="contact-linkedin" class="social-icon">LinkedIn</a>
+                    <a href="#" id="contact-github" class="social-icon">GitHub</a>
+                    <a href="#" id="contact-website" class="social-icon">Website</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Tanguturi Venkata Sujith Gopi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const userData = {
+            "basics": {
+                "fullName": "Tanguturi Venkata Sujith Gopi",
+                "title": "Computer Science Undergraduate",
+                "summary": "Detail-oriented Computer Science undergraduate with hands-on experience in Full Stack web development and backend systems. Proficient in HTML, CSS, JavaScript, React, Node.js, and Firebase, with strong foundations in Python and Machine Learning. Experienced in building responsive web applications, integrating APIs, and deploying end-to-end solutions. Currently pursuing a B.Tech in Computer Science (Graduating 2026).",
+                "location": {
+                    "city": "Nellore",
+                    "country": "India"
+                },
+                "contact": {
+                    "email": "sujithgopi740@gmail.com",
+                    "phone": "+91- 7989418257",
+                    "website": "sujith-gopi.netlify.app",
+                    "linkedin": "linkedin.com/in/tanguturi-venkata-sujith-gopi",
+                    "github": "github.com/Sujith8257"
+                }
+            },
+            "skills": [
+                {
+                    "category": "Programming Languages",
+                    "items": ["Python", "C", "JavaScript", "Java"]
+                },
+                {
+                    "category": "Frontend",
+                    "items": ["HTML5", "CSS3", "React"]
+                },
+                {
+                    "category": "Backend",
+                    "items": ["Node.js", "Express.js", "Flask"]
+                },
+                {
+                    "category": "CRM",
+                    "items": ["SAP MM"]
+                },
+                {
+                    "category": "Web Technologies",
+                    "items": ["Django", "Flask", "Tailwind", "Streamlit", "Gradio"]
+                },
+                {
+                    "category": "Database Systems",
+                    "items": ["Google Firebase", "MySQL", "MongoDB", "SQLite", "Supabase"]
+                },
+                {
+                    "category": "DevOps & Version Control",
+                    "items": ["Git", "GitHub"]
+                },
+                {
+                    "category": "Cloud Fundamentals",
+                    "items": ["Google Cloud Platform"]
+                },
+                {
+                    "category": "App Building",
+                    "items": ["Flutter"]
+                },
+                {
+                    "category": "AIML",
+                    "items": ["Deep Learning & Machine Learning Modeling", "Prompt Engineering", "Computer Vision", "GAN", "Scikit-Learn"]
+                },
+                {
+                    "category": "Other Tools & Technologies",
+                    "items": ["Kaggle", "LaTeX", "Figma", "Netlify", "Railway"]
+                }
+            ],
+            "experience": [
+                {
+                    "jobTitle": "",
+                    "company": "",
+                    "location": "",
+                    "startDate": "",
+                    "endDate": "",
+                    "description": ""
+                }
+            ],
+            "projects": [
+                {
+                    "name": "NetMark – Proxyless, Efficient Real-time Attendance App",
+                    "description": "Built a full-stack attendance system with role-based access for Admins and Students. Designed secure authentication and real-time data storage using Firebase. Improved attendance accuracy by implementing subnet-based validation to block proxy attendance attempts.",
+                    "technologies": ["Flutter", "Google Firebase", "Subnetting", "Flask", "OAuth 2.0"],
+                    "link": "https://github.com/Sujith8257/NetMark"
+                },
+                {
+                    "name": "BREEZE – Coastal Tourist Advisor",
+                    "description": "Developed a responsive web application using HTML, CSS, and JavaScript. Integrated Google Maps and weather APIs for real-time, location-based recommendations. Designed clean UI and dynamic content rendering for itinerary planning.",
+                    "technologies": ["HTML", "CSS", "JavaScript", "Google Maps API", "OpenWeatherMap", "Firebase"],
+                    "link": "https://github.com/Sujith8257/Breeze-Coastal-Tourist-Advisor"
+                },
+                {
+                    "name": "Stock Price Prediction & Monitoring Tool",
+                    "description": "Built a data-driven web dashboard to visualize and predict stock price trends. Implemented interactive UI components and backend ML logic.",
+                    "technologies": ["Python", "TensorFlow", "Streamlit", "Yahoo Finance API", "Plotly"],
+                    "link": "https://github.com/Sujith8257/Stock-Price-Prediction-Tool"
+                }
+            ],
+            "education": [
+                {
+                    "degree": "Bachelor of Technology in Computer Science and Engineering",
+                    "institution": "Kalasalingam Academy of Research and Education",
+                    "location": "Virudhunagar, Tamil Nadu",
+                    "startYear": "2022",
+                    "endYear": "2026 (Expected)"
+                },
+                {
+                    "degree": "Intermediate",
+                    "institution": "Narayana Junior College",
+                    "location": "Nellore, Andhra Pradesh",
+                    "startYear": "2020",
+                    "endYear": "2022"
+                },
+                {
+                    "degree": "Matriculation/SSC",
+                    "institution": "Narayana Concept School",
+                    "location": "Nellore, Andhra Pradesh",
+                    "startYear": "",
+                    "endYear": "2020"
+                }
+            ],
+            "certifications": [
+                {
+                    "name": "Design and Analysis of Algorithms",
+                    "issuer": "CodeChef",
+                    "year": "2024"
+                },
+                {
+                    "name": "212CSE2305: Database Management Systems",
+                    "issuer": "CodeChef",
+                    "year": "2024"
+                }
+            ],
+            "languages": [
+                {
+                    "language": "English",
+                    "proficiency": "Professional Working Proficiency"
+                },
+                {
+                    "language": "Telugu",
+                    "proficiency": "Native or Bilingual Proficiency"
+                }
+            ],
+            "achievements": [
+                "Winner – MLStorm Hackathon (2024) for high-accuracy ML solution",
+                "First Prize – IBM Model Craft Competition (Machine Learning) (2023)",
+                "3rd Place – Debug Bounty Competition (2024)",
+                "Finalist – Algorithmist ’24 (GFG KARE) among 300+ participants"
+            ],
+            "interests": []
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Update Header
+            const nameElement = document.getElementById('name');
+            const titleElement = document.getElementById('title');
+            if (userData.basics.fullName) nameElement.textContent = userData.basics.fullName;
+            if (userData.basics.title) titleElement.textContent = userData.basics.title;
+
+            // Update Hero Section
+            const heroNameElement = document.getElementById('hero-name');
+            const heroSummaryElement = document.getElementById('hero-summary');
+            const heroEmailElement = document.getElementById('hero-email');
+            const heroLocationElement = document.getElementById('hero-location');
+
+            if (userData.basics.fullName) heroNameElement.textContent = userData.basics.fullName;
+            if (userData.basics.summary) heroSummaryElement.textContent = userData.basics.summary;
+            if (userData.basics.contact.email) {
+                heroEmailElement.textContent = userData.basics.contact.email;
+                heroEmailElement.href = `mailto:${userData.basics.contact.email}`;
+            } else {
+                heroEmailElement.style.display = 'none';
+            }
+            if (userData.basics.location.city && userData.basics.location.country) {
+                heroLocationElement.textContent = `${userData.basics.location.city}, ${userData.basics.location.country}`;
+            } else {
+                heroLocationElement.style.display = 'none';
+            }
+
+            // Update About Section
+            const aboutSummaryElement = document.getElementById('about-summary');
+            if (userData.basics.summary) {
+                aboutSummaryElement.textContent = userData.basics.summary;
+            } else {
+                document.getElementById('about').style.display = 'none';
+            }
+
+            // Update Skills Section
+            const skillsListElement = document.getElementById('skills-list');
+            if (userData.skills && userData.skills.length > 0) {
+                userData.skills.forEach(skillGroup => {
+                    if (skillGroup.category && skillGroup.items && skillGroup.items.length > 0) {
+                        const skillDiv = document.createElement('div');
+                        skillDiv.className = 'skill-category';
+                        skillDiv.innerHTML = `<h3>${skillGroup.category}</h3><ul>${skillGroup.items.map(item => `<li>${item}</li>`).join('')}</ul>`;
+                        skillsListElement.appendChild(skillDiv);
+                    }
+                });
+            } else {
+                document.getElementById('skills').style.display = 'none';
+            }
+
+            // Update Projects Section
+            const projectsListElement = document.getElementById('projects-list');
+            if (userData.projects && userData.projects.length > 0) {
+                userData.projects.forEach(project => {
+                    if (project.name) {
+                        const projectDiv = document.createElement('div');
+                        projectDiv.className = 'project';
+                        projectDiv.innerHTML = `
+                            <h3>${project.name}</h3>
+                            <p>${project.description || ''}</p>
+                            ${project.technologies && project.technologies.length > 0 ? `
+                                <div class="project-tech">
+                                    <strong>Technologies:</strong> ${project.technologies.join(', ')}
+                                </div>` : ''}
+                            ${project.link ? `<a href="${project.link}" target="_blank" class="project-link">View on GitHub</a>` : ''}
+                        `;
+                        projectsListElement.appendChild(projectDiv);
+                    }
+                });
+            } else {
+                document.getElementById('projects').style.display = 'none';
+            }
+
+            // Update Experience Section
+            const experienceListElement = document.getElementById('experience-list');
+            if (userData.experience && userData.experience.length > 0) {
+                userData.experience.forEach(exp => {
+                    if (exp.jobTitle) {
+                        const expDiv = document.createElement('div');
+                        expDiv.className = 'experience-item';
+                        expDiv.innerHTML = `
+                            <h3>${exp.jobTitle}</h3>
+                            <p><strong>${exp.company}</strong>${exp.location ? `, ${exp.location}` : ''}</p>
+                            <p>${exp.startDate || ''} - ${exp.endDate || ''}</p>
+                            <p>${exp.description || ''}</p>
+                        `;
+                        experienceListElement.appendChild(expDiv);
+                    }
+                });
+            } else {
+                document.getElementById('experience').style.display = 'none';
+            }
+
+            // Update Education Section
+            const educationListElement = document.getElementById('education-list');
+            if (userData.education && userData.education.length > 0) {
+                userData.education.forEach(edu => {
+                    if (edu.degree) {
+                        const eduDiv = document.createElement('div');
+                        eduDiv.className = 'education-item';
+                        eduDiv.innerHTML = `
+                            <h3>${edu.degree}</h3>
+                            <p><strong>${edu.institution}</strong>${edu.location ? `, ${edu.location}` : ''}</p>
+                            <p>${edu.startYear || ''} - ${edu.endYear || ''}</p>
+                        `;
+                        educationListElement.appendChild(eduDiv);
+                    }
+                });
+            } else {
+                document.getElementById('education').style.display = 'none';
+            }
+
+            // Update Certifications Section
+            const certificationsListElement = document.getElementById('certifications-list');
+            if (userData.certifications && userData.certifications.length > 0) {
+                userData.certifications.forEach(cert => {
+                    if (cert.name) {
+                        const certDiv = document.createElement('div');
+                        certDiv.className = 'certification-item';
+                        certDiv.innerHTML = `
+                            <h3>${cert.name}</h3>
+                            <p>${cert.issuer || ''} (${cert.year || ''})</p>
+                        `;
+                        certificationsListElement.appendChild(certDiv);
+                    }
+                });
+            } else {
+                document.getElementById('certifications').style.display = 'none';
+            }
+
+            // Update Achievements Section
+            const achievementsListElement = document.getElementById('achievements-list');
+            if (userData.achievements && userData.achievements.length > 0) {
+                userData.achievements.forEach(achievement => {
+                    const li = document.createElement('li');
+                    li.textContent = achievement;
+                    achievementsListElement.appendChild(li);
+                });
+            } else {
+                document.getElementById('achievements').style.display = 'none';
+            }
+
+            // Update Contact Section
+            const contactEmailElement = document.getElementById('contact-email');
+            const contactPhoneElement = document.getElementById('contact-phone');
+            const contactLocationElement = document.getElementById('contact-location');
+            const contactLinkedInElement = document.getElementById('contact-linkedin');
+            const contactGithubElement = document.getElementById('contact-github');
+            const contactWebsiteElement = document.getElementById('contact-website');
+
+            if (userData.basics.contact.email) {
+                contactEmailElement.textContent = userData.basics.contact.email;
+                contactEmailElement.href = `mailto:${userData.basics.contact.email}`;
+            } else {
+                contactEmailElement.style.display = 'none';
+            }
+            if (userData.basics.contact.phone) {
+                contactPhoneElement.textContent = userData.basics.contact.phone;
+                contactPhoneElement.href = `tel:${userData.basics.contact.phone}`;
+            } else {
+                contactPhoneElement.style.display = 'none';
+            }
+            if (userData.basics.location.city && userData.basics.location.country) {
+                contactLocationElement.textContent = `${userData.basics.location.city}, ${userData.basics.location.country}`;
+            } else {
+                contactLocationElement.style.display = 'none';
+            }
+            if (userData.basics.contact.linkedin) {
+                contactLinkedInElement.href = `https://${userData.basics.contact.linkedin}`;
+            } else {
+                contactLinkedInElement.style.display = 'none';
+            }
+            if (userData.basics.contact.github) {
+                contactGithubElement.href = `https://${userData.basics.contact.github}`;
+            } else {
+                contactGithubElement.style.display = 'none';
+            }
+            if (userData.basics.contact.website) {
+                contactWebsiteElement.href = `https://${userData.basics.contact.website}`;
+                contactWebsiteElement.textContent = "Portfolio Website";
+            } else {
+                contactWebsiteElement.style.display = 'none';
+            }
+
+            // Update Footer Year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // Remove empty sections
+            document.querySelectorAll('section').forEach(section => {
+                if (section.id !== 'hero' && section.querySelectorAll('h2, h3, p, ul, div, a').length === 0) {
+                    section.style.display = 'none';
+                }
+            });
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
